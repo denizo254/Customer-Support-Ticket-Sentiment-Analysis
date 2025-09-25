@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large data
+*.csv
+*.sqlite
+*.spacy
+*.jsonl
+
+# Model artifacts
+ner_bootstrap_model/model-best/
+ner_bootstrap_model/model-last/
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
+  

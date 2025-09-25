@@ -1,0 +1,32 @@
+[
+  {
+    "data": {
+      "text": "My Laptop 14 Pro battery drains overnight when I leave it plugged in."
+    },
+    "annotations": [
+      {
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "text": "I opened a support chat via WhatsApp but no one responded."
+    },
+    "annotations": [
+      {
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "text": "The printer is jamming paper every time I try to scan."
+    },
+    "annotations": [
+      {
+        "result": []
+      }
+    ]
+  }
+]
